@@ -23,7 +23,7 @@
 
     <groupId>org.basepom.maven</groupId>
     <artifactId>dependency-versions-check-maven-plugin</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.1-ot.1</version>
     <packaging>maven-plugin</packaging>
 
     <description>
